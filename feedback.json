@@ -1,0 +1,122 @@
+[
+  {
+    "accuracy": "partial",
+    "remark": "只识别出来一个葡萄",
+    "detections": [
+      {
+        "class": "grape",
+        "count": 1,
+        "rotten": false
+      }
+    ],
+    "totalCount": 1,
+    "time": "2026-06-09 01:22:54"
+  },
+  {
+    "accuracy": "partial",
+    "remark": "",
+    "detections": [
+      {
+        "class": "grape",
+        "count": 1,
+        "rotten": false
+      }
+    ],
+    "totalCount": 1,
+    "time": "2026-06-09 01:23:00"
+  },
+  {
+    "accuracy": "inaccurate",
+    "remark": "将番茄识别成了葡萄",
+    "detections": [
+      {
+        "class": "grape",
+        "count": 1,
+        "rotten": false
+      }
+    ],
+    "totalCount": 1,
+    "time": "2026-06-09 01:24:11"
+  },
+  {
+    "accuracy": "inaccurate",
+    "remark": "识别错误",
+    "detections": [
+      {
+        "class": "plum",
+        "count": 1,
+        "rotten": false
+      }
+    ],
+    "totalCount": 1,
+    "time": "2026-06-09 17:30:29"
+  },
+  {
+    "accuracy": "inaccurate",
+    "remark": "",
+    "detections": [
+      {
+        "class": "plum",
+        "count": 1,
+        "rotten": false
+      }
+    ],
+    "totalCount": 1,
+    "time": "2026-06-09 17:41:25"
+  },
+  {
+    "accuracy": "partial",
+    "remark": "只识别出葡萄",
+    "detections": [
+      {
+        "class": "grape",
+        "count": 1,
+        "rotten": false
+      }
+    ],
+    "totalCount": 1,
+    "time": "2026-06-09 17:47:16"
+  },
+  {
+    "accuracy": "inaccurate",
+    "remark": "香蕉橙子苹果识别成了李子",
+    "detections": [
+      {
+        "class": "plum",
+        "count": 1,
+        "rotten": false
+      }
+    ],
+    "totalCount": 1,
+    "image_url": "/feedback_images/20260609_180020_6b376f01.jpg",
+    "time": "2026-06-09 18:00:20"
+  },
+  {
+    "accuracy": "partial",
+    "remark": "只识别了葡萄",
+    "detections": [
+      {
+        "class": "grape",
+        "count": 1,
+        "rotten": false
+      }
+    ],
+    "totalCount": 1,
+    "image_url": "/feedback_images/20260609_180215_12ad158b.jpg",
+    "time": "2026-06-09 18:02:15"
+  },
+  {
+    "accuracy": "partial",
+    "remark": "只识别到葡萄",
+    "detections": [
+      {
+        "class": "grape",
+        "count": 1,
+        "rotten": false
+      }
+    ],
+    "totalCount": 1,
+    "image_url": "/feedback_images/20260609_180609_aef9f6f1.jpg",
+    "time": "2026-06-09 18:06:09"
+  }
+]

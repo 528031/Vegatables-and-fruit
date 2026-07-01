@@ -1,0 +1,59 @@
+# === 虚拟环境 ===
+.venv/
+venv/
+env/
+ENV/
+
+# === Python 缓存 ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# === IDE ===
+.idea/
+*.iml
+.vscode/
+
+# === 数据集（太大，不上传） ===
+datasets_detect/
+datasets/
+
+# === 模型权重 ===
+*.pt
+*.pth
+*.onnx
+*.engine
+cloud_model/
+model/
+
+# === 训练输出 ===
+runs/
+
+# === 测试/临时文件 ===
+测试实例/
+test_images/
+report_images/
+output_comparison/
+demo_results/
+1.py
+1.txt
+train_dirty_report.txt
+yolo11l.pt
+yolov11l.pt
+
+# === 文档（可选） ===
+# 保留需求文件和 Dockerfile，排除个人笔记
+训练后优化方案.md
+名词解释.md
+项目总结.md
+答辩PPT_蔬果检测识别系统.pptx
+实训报告模板*.docx
+
+# === 云脚本（本地不需要） ===
+*cloud.py
+
+# === 系统文件 ===
+.DS_Store
+Thumbs.db
+*.log

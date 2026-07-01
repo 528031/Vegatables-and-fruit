@@ -1,0 +1,359 @@
+{
+  "num_classes": 64,
+  "classes": {
+    "0": [
+      "apple_fresh",
+      "苹果",
+      false
+    ],
+    "1": [
+      "apple_rotten",
+      "苹果",
+      true
+    ],
+    "2": [
+      "banana_fresh",
+      "香蕉",
+      false
+    ],
+    "3": [
+      "banana_rotten",
+      "香蕉",
+      true
+    ],
+    "4": [
+      "orange_fresh",
+      "橙子",
+      false
+    ],
+    "5": [
+      "orange_rotten",
+      "橙子",
+      true
+    ],
+    "6": [
+      "tomato_fresh",
+      "番茄",
+      false
+    ],
+    "7": [
+      "tomato_rotten",
+      "番茄",
+      true
+    ],
+    "8": [
+      "potato_fresh",
+      "土豆",
+      false
+    ],
+    "9": [
+      "potato_rotten",
+      "土豆",
+      true
+    ],
+    "10": [
+      "cucumber_fresh",
+      "黄瓜",
+      false
+    ],
+    "11": [
+      "cucumber_rotten",
+      "黄瓜",
+      true
+    ],
+    "12": [
+      "carrot_fresh",
+      "胡萝卜",
+      false
+    ],
+    "13": [
+      "carrot_rotten",
+      "胡萝卜",
+      true
+    ],
+    "14": [
+      "bell_pepper_fresh",
+      "甜椒",
+      false
+    ],
+    "15": [
+      "bell_pepper_rotten",
+      "甜椒",
+      true
+    ],
+    "16": [
+      "strawberry_fresh",
+      "草莓",
+      false
+    ],
+    "17": [
+      "strawberry_rotten",
+      "草莓",
+      true
+    ],
+    "18": [
+      "grape_fresh",
+      "葡萄",
+      false
+    ],
+    "19": [
+      "grape_rotten",
+      "葡萄",
+      true
+    ],
+    "20": [
+      "mango_fresh",
+      "芒果",
+      false
+    ],
+    "21": [
+      "mango_rotten",
+      "芒果",
+      true
+    ],
+    "22": [
+      "peach_fresh",
+      "桃子",
+      false
+    ],
+    "23": [
+      "peach_rotten",
+      "桃子",
+      true
+    ],
+    "24": [
+      "pear_fresh",
+      "梨",
+      false
+    ],
+    "25": [
+      "pear_rotten",
+      "梨",
+      true
+    ],
+    "26": [
+      "lemon_fresh",
+      "柠檬",
+      false
+    ],
+    "27": [
+      "lemon_rotten",
+      "柠檬",
+      true
+    ],
+    "28": [
+      "broccoli_fresh",
+      "西兰花",
+      false
+    ],
+    "29": [
+      "broccoli_rotten",
+      "西兰花",
+      true
+    ],
+    "30": [
+      "allium_fresh",
+      "葱蒜类",
+      false
+    ],
+    "31": [
+      "allium_rotten",
+      "葱蒜类",
+      true
+    ],
+    "32": [
+      "cabbage_fresh",
+      "卷心菜",
+      false
+    ],
+    "33": [
+      "cabbage_rotten",
+      "卷心菜",
+      true
+    ],
+    "34": [
+      "eggplant_fresh",
+      "茄子",
+      false
+    ],
+    "35": [
+      "eggplant_rotten",
+      "茄子",
+      true
+    ],
+    "36": [
+      "ginger_fresh",
+      "生姜",
+      false
+    ],
+    "37": [
+      "ginger_rotten",
+      "生姜",
+      true
+    ],
+    "38": [
+      "watermelon_fresh",
+      "西瓜",
+      false
+    ],
+    "39": [
+      "watermelon_rotten",
+      "西瓜",
+      true
+    ],
+    "40": [
+      "pineapple_fresh",
+      "菠萝",
+      false
+    ],
+    "41": [
+      "pineapple_rotten",
+      "菠萝",
+      true
+    ],
+    "42": [
+      "kiwi_fresh",
+      "猕猴桃",
+      false
+    ],
+    "43": [
+      "kiwi_rotten",
+      "猕猴桃",
+      true
+    ],
+    "44": [
+      "avocado_fresh",
+      "牛油果",
+      false
+    ],
+    "45": [
+      "avocado_rotten",
+      "牛油果",
+      true
+    ],
+    "46": [
+      "pomegranate_fresh",
+      "石榴",
+      false
+    ],
+    "47": [
+      "pomegranate_rotten",
+      "石榴",
+      true
+    ],
+    "48": [
+      "plum_fresh",
+      "李子",
+      false
+    ],
+    "49": [
+      "plum_rotten",
+      "李子",
+      true
+    ],
+    "50": [
+      "cherry_fresh",
+      "樱桃",
+      false
+    ],
+    "51": [
+      "cherry_rotten",
+      "樱桃",
+      true
+    ],
+    "52": [
+      "cantaloupe_fresh",
+      "哈密瓜",
+      false
+    ],
+    "53": [
+      "cantaloupe_rotten",
+      "哈密瓜",
+      true
+    ],
+    "54": [
+      "papaya_fresh",
+      "木瓜",
+      false
+    ],
+    "55": [
+      "papaya_rotten",
+      "木瓜",
+      true
+    ],
+    "56": [
+      "cauliflower_fresh",
+      "花菜",
+      false
+    ],
+    "57": [
+      "cauliflower_rotten",
+      "花菜",
+      true
+    ],
+    "58": [
+      "pumpkin_fresh",
+      "南瓜",
+      false
+    ],
+    "59": [
+      "pumpkin_rotten",
+      "南瓜",
+      true
+    ],
+    "60": [
+      "radish_fresh",
+      "萝卜",
+      false
+    ],
+    "61": [
+      "radish_rotten",
+      "萝卜",
+      true
+    ],
+    "62": [
+      "celery_fresh",
+      "芹菜",
+      false
+    ],
+    "63": [
+      "celery_rotten",
+      "芹菜",
+      true
+    ]
+  },
+  "veg_name_map": {
+    "apple": "苹果",
+    "banana": "香蕉",
+    "orange": "橙子",
+    "tomato": "番茄",
+    "potato": "土豆",
+    "cucumber": "黄瓜",
+    "carrot": "胡萝卜",
+    "bell_pepper": "甜椒",
+    "strawberry": "草莓",
+    "grape": "葡萄",
+    "mango": "芒果",
+    "peach": "桃子",
+    "pear": "梨",
+    "lemon": "柠檬",
+    "broccoli": "西兰花",
+    "allium": "葱蒜类",
+    "cabbage": "卷心菜",
+    "eggplant": "茄子",
+    "ginger": "生姜",
+    "watermelon": "西瓜",
+    "pineapple": "菠萝",
+    "kiwi": "猕猴桃",
+    "avocado": "牛油果",
+    "pomegranate": "石榴",
+    "plum": "李子",
+    "cherry": "樱桃",
+    "cantaloupe": "哈密瓜",
+    "papaya": "木瓜",
+    "cauliflower": "花菜",
+    "pumpkin": "南瓜",
+    "radish": "萝卜",
+    "celery": "芹菜"
+  }
+}
